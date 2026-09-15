@@ -114,17 +114,17 @@ reg reset_n_ff0;
 reg reset_n_ff1;
 reg reset_n_ff2;
 
+assign reset_n_ff0 = reset_n;
+
 always @(posedge clk, negedge reset_n)
 begin
 	if (~reset_n)
 	begin
-		reset_n_ff0 <= 0;
 		reset_n_ff1 <= 0;
 		reset_n_ff2 <= 0;
 	end	
 	else
 	begin
-		reset_n_ff0 <= reset_n;
 		reset_n_ff1 <= reset_n_ff0;
 		reset_n_ff2 <= reset_n_ff1;
 	end

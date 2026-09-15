@@ -11,6 +11,7 @@ SECTIONS {
   .text ALIGN(0x400) : {
     . = ORIGIN(FLASH);     /* Force section to start at 0x00000000 */
     . = ALIGN(4);
+    PROVIDE(__image_start = .);
     KEEP(*(.bare_start))   /* Place _start first */
     KEEP(*(.start))        /* Place everything else later */
     KEEP(*(.init))

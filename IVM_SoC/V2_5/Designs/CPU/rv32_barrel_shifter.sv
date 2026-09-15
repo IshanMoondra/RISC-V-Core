@@ -39,12 +39,12 @@ begin
     if (enable)
     begin
         casex({direction, logical})
-            2'b11: rd1 <= rs1 >>    shift_amt;  // SRL
-            2'b10: rd1 <= rs1 >>>   shift_amt;  // SRA
-            default: rd1 <= rs1 <<  shift_amt;  // SLL
+            2'b11: rd1 = rs1 >>    shift_amt;  // SRL
+            2'b10: rd1 = rs1 >>>   shift_amt;  // SRA
+            default: rd1 = rs1 <<  shift_amt;  // SLL
         endcase    
     end
     else
-        rd1 <= 0;
+        rd1 = 0;
 end
 endmodule

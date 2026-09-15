@@ -32,29 +32,27 @@ verilator --cc --exe \
     -O3 \
     -Wall \
     --timing \
-    --threads 16 \
+    --threads 1 \
     --build \
     -Mdir obj_dir \
     -o simv_verilator \
 		--top-module soc_fpga_tb_v1 \
 		-DSIM_VERILATOR \
-		-Wno-fatal \
+		-DSIM_DPIC \
+		--report-unoptflat \
 		-Wno-EOFNEWLINE \
 		-Wno-SYNCASYNCNET \
-		-Wno-COMBDLY \
 		-Wno-CASEINCOMPLETE \
 		-Wno-CASEOVERLAP \
 		-Wno-CASEX \
 		-Wno-UNUSEDSIGNAL \
 		-Wno-UNUSEDPARAM \
 		-Wno-UNDRIVEN \
-		-Wno-ALWCOMBORDER \
 		-Wno-BLKSEQ \
 		-Wno-WIDTHEXPAND \
 		-Wno-WIDTHTRUNC \
 		-Wno-IMPLICIT \
 		-Wno-TIMESCALEMOD \
-		-Wno-MULTITOP \
 		-Wno-DECLFILENAME \
 		-Wno-PINCONNECTEMPTY \
 		-Wno-PINMISSING \

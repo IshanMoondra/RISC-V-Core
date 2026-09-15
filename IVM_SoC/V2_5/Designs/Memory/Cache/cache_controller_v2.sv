@@ -87,9 +87,9 @@ genvar i_idx, d_idx;
 
 	always_ff @(posedge clk, negedge rst_n)
 		if (~rst_n)
-			dis_i_cache = 0;
+			dis_i_cache <= 0;
 		else if (set_dis_i_cache)
-			dis_i_cache = data_store[0];
+			dis_i_cache <= data_store[0];
 
 // Dynamic Memory Space Base & Bound MMIO Registers
 	logic [31:0] dynamic_base, dynamic_bound;
@@ -151,16 +151,16 @@ genvar i_idx, d_idx;
 	// FF for Base Buffer Instructions:
 		always_ff @(posedge clk, negedge rst_n)
 			if (~rst_n)
-				base_buffer_instr = 0;
+				base_buffer_instr <= 0;
 			else if (set_base_buffer_instr)
-				base_buffer_instr = new_base_instr;
+				base_buffer_instr <= new_base_instr;
 
 	// FF for Base Buffer Data:
 		always_ff @(posedge clk, negedge rst_n)
 			if (~rst_n)
-				base_buffer_data = 0;
+				base_buffer_data <= 0;
 			else if (set_base_buffer_data)
-				base_buffer_data = new_base_data;
+				base_buffer_data <= new_base_data;
 		
 	// Bound Buffer Logic: Instruction & Data
 		assign bound_buffer_instr = base_buffer_instr + i_slice_size;
@@ -337,11 +337,11 @@ for (d_idx = 0; d_idx < num_d_ways; d_idx = d_idx + 1)
 	// State Machine FF
 		always_ff @(posedge clk, negedge rst_n)
 			if (~rst_n)
-				iSTATE = IDLE;
+				iSTATE <= IDLE;
 			else if (dis_i_cache)
-				iSTATE = IDLE;
+				iSTATE <= IDLE;
 			else
-				iSTATE = iNEXT_STATE;
+				iSTATE <= iNEXT_STATE;
 
 // L2 Helpers
 	logic [i_addr_width:0] fetch_count_instr;
@@ -460,6 +460,9 @@ for (d_idx = 0; d_idx < num_d_ways; d_idx = d_idx + 1)
 				l2_store							= 0;
 				l2_high_bit_enable		= 0;
 				
+				// Moving this up to see if Verilator still thinks there is a Circular Combinational Feedback loop here. 
+				d_cache_addr        = (cache_enable | cache_enable_ff) ? (data_address) : (32'h0);
+
 				// L2 Clock Gater
 				l2_clock_enable				= 0;
 				
@@ -490,7 +493,7 @@ for (d_idx = 0; d_idx < num_d_ways; d_idx = d_idx + 1)
 				i_cache_addr        = pc_fetch;
 
 				d_cache_store       = (cache_enable | cache_enable_ff) ? (data_store) 	: (32'h0);
-				d_cache_addr        = (cache_enable | cache_enable_ff) ? (data_address) : (32'h0);
+				// d_cache_addr        = (cache_enable | cache_enable_ff) ? (data_address) : (32'h0);
 
 				iNEXT_STATE         = iSTATE;
 			

@@ -1,0 +1,820 @@
+Archive member included to satisfy reference by file (symbol)
+
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_divdi3.o)
+                              /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_uart.o (__divdi3)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_moddi3.o)
+                              /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_uart.o (__moddi3)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+                              /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_compute.o (__mulsi3)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(div.o)
+                              /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_compute.o (__divsi3)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_divdi3.o) (__clz_tab)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-exit.o)
+                              /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o (exit)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-exit.o) (__stdio_exit_handler)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fwalk.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o) (_fwalk_sglue)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o) (__sread)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-closer.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o) (_close_r)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-reent.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-closer.o) (errno)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-impure.o)
+                              /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o (_impure_ptr)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lseekr.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o) (_lseek_r)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-readr.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o) (_read_r)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-writer.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o) (_write_r)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-errno.o)
+                              /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o (__errno)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-init.o)
+                              /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o (__libc_init_array)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-memset.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o) (memset)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-exit.o) (__call_exitprocs)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-atexit.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o) (atexit)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-reent.o) (_free_r)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o) (_malloc_r)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mlock.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o) (__malloc_lock)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fclose.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o) (_fclose_r)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fflush.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fclose.o) (__sflush_r)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-sbrkr.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o) (_sbrk_r)
+/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__atexit.o)
+                              /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-atexit.o) (__register_exitproc)
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00000000         0x00040000         xr
+IO_MEM           0x00200000         0x00200000         rw
+TCM              0x10000000         0x00002000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+LOAD /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o
+LOAD /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+LOAD /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_compute.o
+LOAD /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_uart.o
+LOAD /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a
+START GROUP
+LOAD /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a
+LOAD /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libgloss.a
+END GROUP
+LOAD /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a
+
+.text           0x00000000     0x473c
+                0x00000000                        . = ORIGIN (FLASH)
+                0x00000000                        . = ALIGN (0x4)
+ *(.bare_start)
+ .bare_start    0x00000000       0xa4 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o
+                0x00000000                _start
+ *(.start)
+ .start         0x000000a4       0xc8 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+                0x000000a4                soc_bootup
+ *(.init)
+ *(.text.startup)
+ *(.text)
+ .text          0x0000016c      0x318 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+                0x0000016c                debug_stdout
+                0x00000324                dump_stream
+                0x000003c4                main
+ .text          0x00000484       0x24 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o
+                0x00000484                stdio_exit_stub
+ .text          0x000004a8      0x42c /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+                0x00000504                _sbrk
+                0x000005a4                _write
+                0x00000620                _read
+                0x0000069c                _close
+                0x000006c8                _fstat
+                0x00000704                _isatty
+                0x00000730                _lseek
+                0x00000764                _open
+                0x00000798                _kill
+                0x000007d8                _getpid
+                0x00000800                __libc_fini_array
+                0x00000860                _exit
+ .text          0x000008d4      0x464 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_compute.o
+                0x00000930                get_free_bytes
+                0x0000096c                cmd_free
+                0x000009b4                cmd_echo
+                0x000009f0                cmd_help
+                0x00000a60                cmd_exit
+                0x00000aa0                math_gauntlet
+                0x00000bac                compute
+                0x00000c14                fibonacci_iterative
+                0x00000cc8                fibonacci_recursive
+ .text          0x00000d38      0xb48 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_uart.o
+                0x00000d38                uart_getc
+                0x00000db8                uart_putc
+                0x00000e24                uart_print
+                0x00000ea4                dump_result
+                0x00000fe4                strncmp
+                0x000010a4                strcmp
+                0x00001150                dump_buffer
+                0x000011ec                uart_print_hex32
+                0x000012a4                uart_print_int32
+                0x000013b4                uart_print_int64
+                0x00001528                uart_getline
+                0x00001670                cmd_arg_tokenizer
+                0x00001798                process_command
+ .text          0x00001880        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_divdi3.o)
+ .text          0x00001880        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_moddi3.o)
+ .text          0x00001880       0x24 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+                0x00001880                __mulsi3
+ .text          0x000018a4       0xb4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(div.o)
+                0x000018a4                __divsi3
+                0x000018ac                __hidden___udivsi3
+                0x000018ac                __udivsi3
+                0x000018f4                __umodsi3
+                0x00001928                __modsi3
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-exit.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fwalk.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-closer.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-reent.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-impure.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lseekr.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-readr.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-writer.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-errno.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-init.o)
+ .text          0x00001958        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+ .text          0x00001958       0xdc /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-memset.o)
+                0x00001958                memset
+ .text          0x00001a34        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+ .text          0x00001a34        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-atexit.o)
+ .text          0x00001a34        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o)
+ .text          0x00001a34        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+ .text          0x00001a34        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mlock.o)
+ .text          0x00001a34        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fclose.o)
+ .text          0x00001a34        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fflush.o)
+ .text          0x00001a34        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-sbrkr.o)
+ .text          0x00001a34        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__atexit.o)
+ *(.text.*)
+ .text.__divdi3
+                0x00001a34      0x6dc /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_divdi3.o)
+                0x00001a34                __divdi3
+ .text.__moddi3
+                0x00002110      0x688 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_moddi3.o)
+                0x00002110                __moddi3
+ .text.exit     0x00002798       0x30 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-exit.o)
+                0x00002798                exit
+ .text.stdio_exit_handler
+                0x000027c8       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x000027e4       0x70 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00002854       0x40 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00002894       0x40 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x000028d4      0x190 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+ .text.__sfp    0x00002a64      0x15c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                0x00002a64                __sfp
+ .text.__sinit  0x00002bc0       0x70 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                0x00002bc0                __sinit
+ .text.__sfp_lock_acquire
+                0x00002c30        0xc /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                0x00002c30                __sfp_lock_acquire
+ .text.__sfp_lock_release
+                0x00002c3c        0xc /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                0x00002c3c                __sfp_lock_release
+ .text.__fp_lock_all
+                0x00002c48       0x34 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                0x00002c48                __fp_lock_all
+ .text.__fp_unlock_all
+                0x00002c7c       0x34 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                0x00002c7c                __fp_unlock_all
+ .text._fwalk_sglue
+                0x00002cb0       0xb4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fwalk.o)
+                0x00002cb0                _fwalk_sglue
+ .text.__sread  0x00002d64       0x5c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+                0x00002d64                __sread
+ .text.__seofread
+                0x00002dc0        0x8 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+                0x00002dc0                __seofread
+ .text.__swrite
+                0x00002dc8       0x88 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+                0x00002dc8                __swrite
+ .text.__sseek  0x00002e50       0x64 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+                0x00002e50                __sseek
+ .text.__sclose
+                0x00002eb4        0x8 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+                0x00002eb4                __sclose
+ .text._close_r
+                0x00002ebc       0x58 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-closer.o)
+                0x00002ebc                _close_r
+ .text._reclaim_reent
+                0x00002f14       0xe8 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-reent.o)
+                0x00002f14                _reclaim_reent
+ .text._lseek_r
+                0x00002ffc       0x64 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lseekr.o)
+                0x00002ffc                _lseek_r
+ .text._read_r  0x00003060       0x64 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-readr.o)
+                0x00003060                _read_r
+ .text._write_r
+                0x000030c4       0x64 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-writer.o)
+                0x000030c4                _write_r
+ .text.__errno  0x00003128        0xc /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-errno.o)
+                0x00003128                __errno
+ .text.__libc_init_array
+                0x00003134       0x8c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-init.o)
+                0x00003134                __libc_init_array
+ .text.__retarget_lock_init
+                0x000031c0        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x000031c0                __retarget_lock_init
+ .text.__retarget_lock_init_recursive
+                0x000031c4        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x000031c4                __retarget_lock_init_recursive
+ .text.__retarget_lock_close
+                0x000031c8        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x000031c8                __retarget_lock_close
+ .text.__retarget_lock_close_recursive
+                0x000031cc        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x000031cc                __retarget_lock_close_recursive
+ .text.__retarget_lock_acquire
+                0x000031d0        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x000031d0                __retarget_lock_acquire
+ .text.__retarget_lock_acquire_recursive
+                0x000031d4        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x000031d4                __retarget_lock_acquire_recursive
+ .text.__retarget_lock_try_acquire
+                0x000031d8        0x8 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x000031d8                __retarget_lock_try_acquire
+ .text.__retarget_lock_try_acquire_recursive
+                0x000031e0        0x8 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x000031e0                __retarget_lock_try_acquire_recursive
+ .text.__retarget_lock_release
+                0x000031e8        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x000031e8                __retarget_lock_release
+ .text.__retarget_lock_release_recursive
+                0x000031ec        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x000031ec                __retarget_lock_release_recursive
+ .text.startup.register_fini
+                0x000031f0       0x18 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+ .text.__call_exitprocs
+                0x00003208      0x174 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+                0x00003208                __call_exitprocs
+ .text.atexit   0x0000337c       0x14 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-atexit.o)
+                0x0000337c                atexit
+ .text._malloc_trim_r
+                0x00003390      0x134 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o)
+                0x00003390                _malloc_trim_r
+ .text._free_r  0x000034c4      0x2f0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o)
+                0x000034c4                _free_r
+ .text._malloc_r
+                0x000037b4      0x8a4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+                0x000037b4                _malloc_r
+ .text.__malloc_lock
+                0x00004058        0xc /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mlock.o)
+                0x00004058                __malloc_lock
+ .text.__malloc_unlock
+                0x00004064        0xc /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mlock.o)
+                0x00004064                __malloc_unlock
+ .text._fclose_r
+                0x00004070      0x16c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fclose.o)
+                0x00004070                _fclose_r
+ .text.fclose   0x000041dc       0x10 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fclose.o)
+                0x000041dc                fclose
+ .text.__sflush_r
+                0x000041ec      0x25c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fflush.o)
+                0x000041ec                __sflush_r
+ .text._fflush_r
+                0x00004448       0xc8 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fflush.o)
+                0x00004448                _fflush_r
+ .text.fflush   0x00004510       0xe8 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fflush.o)
+                0x00004510                fflush
+ .text._sbrk_r  0x000045f8       0x58 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-sbrkr.o)
+                0x000045f8                _sbrk_r
+ .text.__register_exitproc
+                0x00004650       0xec /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__atexit.o)
+                0x00004650                __register_exitproc
+ *(.fini)
+
+.spi_gpio
+ *(.spi_gpio)
+
+.spi_compute
+ *(.spi_compute)
+
+.spi_uart
+ *(.spi_uart)
+
+.eh_frame       0x00004800      0x128
+ *(.eh_frame)
+ .eh_frame      0x00004800       0x9c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_divdi3.o)
+ .eh_frame      0x0000489c       0x8c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_moddi3.o)
+                                 0xa0 (size before relaxing)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.rtti
+ *(.rtti*)
+
+.vtable
+ *(.vtable*)
+
+.init_array     0x00004c00        0x0
+                0x00004c00                        PROVIDE (__init_array_start = .)
+ *(.init_array)
+                0x00004c00                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x00004c00        0x0
+                0x00004c00                        PROVIDE (__fini_array_start = .)
+ *(.fini_array)
+                0x00004c00                        PROVIDE (__fini_array_end = .)
+                0x00030000                        . = 0x30000
+
+.rodata         0x00030000      0x320
+ *(.rodata)
+ .rodata        0x00030000       0x81 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+ *fill*         0x00030081        0x3 
+ .rodata        0x00030084        0x2 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o
+ *fill*         0x00030086        0x2 
+ .rodata        0x00030088       0x9f /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+ *fill*         0x00030127        0x1 
+ .rodata        0x00030128       0x94 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_compute.o
+ .rodata        0x000301bc       0x61 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_uart.o
+ *(.rodata.*)
+ *fill*         0x0003021d        0x3 
+ .rodata.__clz_tab
+                0x00030220      0x100 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+                0x00030220                __clz_tab
+ *(.const)
+ *(.const.*)
+
+.rela.dyn       0x00030320        0x0
+ .rela.bare_start
+                0x00030320        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+ .rela.text     0x00030320        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+ .rela.start    0x00030320        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+ .rela.sdata    0x00030320        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+ .rela.text.__libc_init_array
+                0x00030320        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+ .rela.text.startup.register_fini
+                0x00030320        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+                0x00034000                        . = 0x34000
+
+.data           0x00034000      0x558
+                0x00034000                        __data_start = .
+ *(.data)
+ .data          0x00034000        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+ .data          0x00034000        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o
+ .data          0x00034000        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+ .data          0x00034000        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_compute.o
+ .data          0x00034000        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_uart.o
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_divdi3.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_moddi3.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(div.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-exit.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fwalk.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-closer.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-reent.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-impure.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lseekr.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-readr.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-writer.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-errno.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-init.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-memset.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-atexit.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mlock.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fclose.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fflush.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-sbrkr.o)
+ .data          0x00034000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__atexit.o)
+ *(.data.*)
+ .data.__sglue  0x00034000        0xc /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                0x00034000                __sglue
+ *fill*         0x0003400c        0x4 
+ .data._impure_data
+                0x00034010      0x140 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-impure.o)
+                0x00034010                _impure_data
+ .data.__malloc_av_
+                0x00034150      0x408 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+                0x00034150                __malloc_av_
+                0x00034558                        __data_end = .
+
+.init_array.00000
+                0x00034558        0x4
+ .init_array.00000
+                0x00034558        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+
+.sdata          0x00034800       0x14
+                0x00034800                        PROVIDE (__sdata_start = .)
+ *(.sdata)
+ .sdata         0x00034800        0x4 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+                0x00034800                __curr_heap_end_ptr
+ *(.sdata.*)
+ .sdata._impure_ptr
+                0x00034804        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-impure.o)
+                0x00034804                _impure_ptr
+ .sdata.__atexit_recursive_mutex
+                0x00034808        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+                0x00034808                __atexit_recursive_mutex
+ .sdata.__malloc_sbrk_base
+                0x0003480c        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+                0x0003480c                __malloc_sbrk_base
+ .sdata.__malloc_trim_threshold
+                0x00034810        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+                0x00034810                __malloc_trim_threshold
+ *(.srodata)
+ *(.srodata.*)
+                [!provide]                        PROVIDE (__sdata_end = .)
+
+.sbss           0x00035000       0x3c
+                0x00035000                        PROVIDE (__sbss_start = .)
+ *(.sbss)
+ .sbss          0x00035000        0x4 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+                0x00035000                __dso_handle
+ *(.sbss.*)
+ .sbss.__stdio_exit_handler
+                0x00035004        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                0x00035004                __stdio_exit_handler
+ .sbss.errno    0x00035008        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-reent.o)
+                0x00035008                errno
+ .sbss.__lock___arc4random_mutex
+                0x0003500c        0x1 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x0003500c                __lock___arc4random_mutex
+ *fill*         0x0003500d        0x3 
+ .sbss.__lock___dd_hash_mutex
+                0x00035010        0x1 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x00035010                __lock___dd_hash_mutex
+ *fill*         0x00035011        0x3 
+ .sbss.__lock___tz_mutex
+                0x00035014        0x1 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x00035014                __lock___tz_mutex
+ *fill*         0x00035015        0x3 
+ .sbss.__lock___env_recursive_mutex
+                0x00035018        0x1 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x00035018                __lock___env_recursive_mutex
+ *fill*         0x00035019        0x3 
+ .sbss.__lock___malloc_recursive_mutex
+                0x0003501c        0x1 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x0003501c                __lock___malloc_recursive_mutex
+ *fill*         0x0003501d        0x3 
+ .sbss.__lock___at_quick_exit_mutex
+                0x00035020        0x1 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x00035020                __lock___at_quick_exit_mutex
+ *fill*         0x00035021        0x3 
+ .sbss.__lock___atexit_recursive_mutex
+                0x00035024        0x1 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x00035024                __lock___atexit_recursive_mutex
+ *fill*         0x00035025        0x3 
+ .sbss.__lock___sfp_recursive_mutex
+                0x00035028        0x1 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                0x00035028                __lock___sfp_recursive_mutex
+ *fill*         0x00035029        0x3 
+ .sbss.__atexit
+                0x0003502c        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+                0x0003502c                __atexit
+ .sbss.__malloc_max_total_mem
+                0x00035030        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+                0x00035030                __malloc_max_total_mem
+ .sbss.__malloc_max_sbrked_mem
+                0x00035034        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+                0x00035034                __malloc_max_sbrked_mem
+ .sbss.__malloc_top_pad
+                0x00035038        0x4 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+                0x00035038                __malloc_top_pad
+                0x0003503c                        PROVIDE (__sbss_end = .)
+
+.bss            0x00035800      0x2f0
+                0x00035800                        PROVIDE (__bss_start = .)
+ *(.bss)
+ .bss           0x00035800        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+ .bss           0x00035800        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o
+ .bss           0x00035800        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+ .bss           0x00035800        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_compute.o
+ .bss           0x00035800        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_uart.o
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_divdi3.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_moddi3.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(div.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-exit.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fwalk.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-closer.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-reent.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-impure.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lseekr.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-readr.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-writer.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-errno.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-init.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-memset.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-atexit.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mlock.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fclose.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fflush.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-sbrkr.o)
+ .bss           0x00035800        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__atexit.o)
+ *(.bss.*)
+ .bss.__sf      0x00035800      0x138 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                0x00035800                __sf
+ .bss.__malloc_current_mallinfo
+                0x00035938       0x28 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+                0x00035938                __malloc_current_mallinfo
+ .bss.__atexit0
+                0x00035960      0x190 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__atexit.o)
+                0x00035960                __atexit0
+ *(COMMON)
+                0x00035af0                        PROVIDE (__bss_end = .)
+
+.heap           0x00036000     0x4000
+                0x00036000                        PROVIDE (__heap_start = .)
+ *(.heap*)
+                0x0003a000                        . = (. + 0x4000)
+ *fill*         0x00036000     0x4000 
+                [!provide]                        PROVIDE (__heap_end = .)
+
+.stack          0x0003a000        0x0
+                [!provide]                        PROVIDE (__stack_start = .)
+ *(.stack*)
+                [!provide]                        PROVIDE (__stack_end = 0x40000)
+                0x00040000                        _end = 0x40000
+                0x00040000                        PROVIDE (_stack_end = 0x40000)
+                0x00036000                        PROVIDE (_heap_start = __heap_start)
+                0x00035000                        PROVIDE (_global_pointer = (__sdata_start + 0x800))
+                0x00200000                        PROVIDE (IO_BASE = 0x200000)
+                [!provide]                        PROVIDE (SET_DYNAMIC_BASE = ((IO_BASE + 0x400) + 0x0))
+                [!provide]                        PROVIDE (SET_DYNAMIC_BOUND = ((IO_BASE + 0x400) + 0x4))
+                [!provide]                        PROVIDE (GET_DYNAMIC_BASE = ((IO_BASE + 0x400) + 0x8))
+                [!provide]                        PROVIDE (GET_DYNAMIC_BOUND = ((IO_BASE + 0x400) + 0xc))
+                [!provide]                        PROVIDE (SET_DIS_I_CACHE = ((IO_BASE + 0x400) + 0x10))
+                [!provide]                        PROVIDE (GET_DIS_I_CACHE = ((IO_BASE + 0x400) + 0x14))
+                [!provide]                        PROVIDE (SET_I_LOCK = ((IO_BASE + 0x400) + 0x18))
+                [!provide]                        PROVIDE (SET_D_LOCK = ((IO_BASE + 0x400) + 0x1c))
+                [!provide]                        PROVIDE (GET_I_LOCK = ((IO_BASE + 0x400) + 0x20))
+                [!provide]                        PROVIDE (GET_D_LOCK = ((IO_BASE + 0x400) + 0x24))
+                0x00200800                        PROVIDE (UART_BAUD = ((IO_BASE + 0x800) + 0x0))
+                0x00200804                        PROVIDE (UART_RECV = ((IO_BASE + 0x800) + 0x4))
+                0x00200808                        PROVIDE (UART_SEND = ((IO_BASE + 0x800) + 0x8))
+                0x0020080c                        PROVIDE (UART_STAT = ((IO_BASE + 0x800) + 0xc))
+                [!provide]                        PROVIDE (SPI_BASE = (IO_BASE + 0xc00))
+                [!provide]                        PROVIDE (SET_PERFMON_STATUS = (IO_BASE + 0x1000))
+                [!provide]                        PROVIDE (SET_PERFMON_SCALAR = (IO_BASE + 0x1004))
+                [!provide]                        PROVIDE (SET_PERFMON_TIMER = (IO_BASE + 0x1008))
+                [!provide]                        PROVIDE (GET_PERFMON_STATUS = (IO_BASE + 0x100c))
+                [!provide]                        PROVIDE (GET_PERFMON_SOCH = (IO_BASE + 0x1010))
+                [!provide]                        PROVIDE (GET_PERFMON_SOCL = (IO_BASE + 0x1014))
+                [!provide]                        PROVIDE (GET_PERFMON_COREH = (IO_BASE + 0x1018))
+                [!provide]                        PROVIDE (GET_PERFMON_COREL = (IO_BASE + 0x101c))
+                [!provide]                        PROVIDE (GET_PERFMON_SCALAR = (IO_BASE + 0x1020))
+                [!provide]                        PROVIDE (GET_PERFMON_TIMER = (IO_BASE + 0x1024))
+                0x00201028                        PROVIDE (GET_PERFMON_MISS = (IO_BASE + 0x1028))
+                [!provide]                        PROVIDE (GET_PERFMON_RET_CNT = (IO_BASE + 0x102c))
+                [!provide]                        PROVIDE (PET_WATCHDOG = (IO_BASE + 0x1030))
+                0x00201034                        PROVIDE (SET_WATCHDOG_HIGH = (IO_BASE + 0x1034))
+                0x00201038                        PROVIDE (SET_WATCHDOG_LOW = (IO_BASE + 0x1038))
+                0x0020103c                        PROVIDE (GET_WATCHDOG_HIGH = (IO_BASE + 0x103c))
+                0x00201040                        PROVIDE (GET_WATCHDOG_LOW = (IO_BASE + 0x1040))
+                [!provide]                        PROVIDE (SET_DIS_SRAM_GATER = (IO_BASE + 0x1044))
+                [!provide]                        PROVIDE (GET_DIS_SRAM_GATER = (IO_BASE + 0x1048))
+                [!provide]                        PROVIDE (GET_GPIO_WORD = (IO_BASE + 0x1400))
+                [!provide]                        PROVIDE (GET_GPIO_HALF_HIGH = (IO_BASE + 0x1404))
+                [!provide]                        PROVIDE (GET_GPIO_HALF_LOW = (IO_BASE + 0x1408))
+                [!provide]                        PROVIDE (GET_FLASH_SPECIAL = (IO_BASE + 0x140c))
+                [!provide]                        PROVIDE (GET_GPIO_CHAN0 = (IO_BASE + 0x1410))
+                [!provide]                        PROVIDE (GET_GPIO_CHAN1 = (IO_BASE + 0x1414))
+                [!provide]                        PROVIDE (GET_GPIO_CHAN2 = (IO_BASE + 0x1418))
+                [!provide]                        PROVIDE (GET_GPIO_CHAN3 = (IO_BASE + 0x141c))
+                [!provide]                        PROVIDE (SET_GPIO_WORD = (IO_BASE + 0x1420))
+                [!provide]                        PROVIDE (SET_GPIO_HALF_HIGH = (IO_BASE + 0x1424))
+                [!provide]                        PROVIDE (SET_GPIO_HALF_LOW = (IO_BASE + 0x1428))
+                [!provide]                        PROVIDE (SET_FLASH_SPECIAL = (IO_BASE + 0x142c))
+                [!provide]                        PROVIDE (SET_GPIO_CHAN0 = (IO_BASE + 0x1430))
+                [!provide]                        PROVIDE (SET_GPIO_CHAN1 = (IO_BASE + 0x1434))
+                [!provide]                        PROVIDE (SET_GPIO_CHAN2 = (IO_BASE + 0x1438))
+                [!provide]                        PROVIDE (SET_GPIO_CHAN3 = (IO_BASE + 0x143c))
+OUTPUT(/home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.elf elf32-littleriscv)
+
+.comment        0x00000000       0x33
+ .comment       0x00000000       0x33 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_compute.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_uart.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_divdi3.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_moddi3.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-exit.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fwalk.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-closer.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-reent.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-impure.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lseekr.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-readr.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-writer.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-errno.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-init.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-atexit.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mlock.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fclose.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fflush.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-sbrkr.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__atexit.o)
+                                 0x34 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_compute.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_uart.o
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_divdi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_moddi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-exit.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fwalk.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-closer.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-reent.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-impure.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lseekr.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-readr.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-writer.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-errno.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-init.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-atexit.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mlock.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fclose.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fflush.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-sbrkr.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__atexit.o)
+
+.riscv.attributes
+                0x00000000       0x1c
+ .riscv.attributes
+                0x00000000       0x1c /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/echo_v8.o
+ .riscv.attributes
+                0x0000001c       0x1c /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_start.o
+ .riscv.attributes
+                0x00000038       0x1c /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/soc_syscalls.o
+ .riscv.attributes
+                0x00000054       0x1c /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_compute.o
+ .riscv.attributes
+                0x00000070       0x1c /home/ishan-moondra/Desktop/GitHub/SOC_Stuff/RISC-V-Core/IVM_SoC/Firmware/build/spi_uart.o
+ .riscv.attributes
+                0x0000008c       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_divdi3.o)
+ .riscv.attributes
+                0x000000a8       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_moddi3.o)
+ .riscv.attributes
+                0x000000c4       0x1a /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+ .riscv.attributes
+                0x000000de       0x1a /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(div.o)
+ .riscv.attributes
+                0x000000f8       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+ .riscv.attributes
+                0x00000114       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-exit.o)
+ .riscv.attributes
+                0x00000130       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-findfp.o)
+ .riscv.attributes
+                0x0000014c       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fwalk.o)
+ .riscv.attributes
+                0x00000168       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-stdio.o)
+ .riscv.attributes
+                0x00000184       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-closer.o)
+ .riscv.attributes
+                0x000001a0       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-reent.o)
+ .riscv.attributes
+                0x000001bc       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-impure.o)
+ .riscv.attributes
+                0x000001d8       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lseekr.o)
+ .riscv.attributes
+                0x000001f4       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-readr.o)
+ .riscv.attributes
+                0x00000210       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-writer.o)
+ .riscv.attributes
+                0x0000022c       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-errno.o)
+ .riscv.attributes
+                0x00000248       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-init.o)
+ .riscv.attributes
+                0x00000264       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-lock.o)
+ .riscv.attributes
+                0x00000280       0x1a /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-memset.o)
+ .riscv.attributes
+                0x0000029a       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__call_atexit.o)
+ .riscv.attributes
+                0x000002b6       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-atexit.o)
+ .riscv.attributes
+                0x000002d2       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-freer.o)
+ .riscv.attributes
+                0x000002ee       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mallocr.o)
+ .riscv.attributes
+                0x0000030a       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-mlock.o)
+ .riscv.attributes
+                0x00000326       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fclose.o)
+ .riscv.attributes
+                0x00000342       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-fflush.o)
+ .riscv.attributes
+                0x0000035e       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-sbrkr.o)
+ .riscv.attributes
+                0x0000037a       0x1c /opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/rv32i/ilp32/libc.a(libc_a-__atexit.o)

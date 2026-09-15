@@ -10,6 +10,10 @@ if [[ "$HOSTNAME" == "ogras-elab-zeus-ak-3539aeh" ]]; then
 		export MSYS_NO_PATHCONV=1
 		export PROJ_ROOT="/e/GitHub"
 		export VERDI_HOME="/e/GitHub"
+	elif [[ "$HOSTNAME" == "ishan-moondra-HP-EliteDesk-805-G6-SFF-PC" ]]; then
+		export PROJ_ROOT="/home/ishan-moondra/Desktop/GitHub/SOC_Stuff"
+		export VERDI_HOME="/home/ishan-moondra/Desktop/GitHub/SOC_Stuff"
+		export PATH="/opt/xpack-riscv-none-elf-gcc-15.2.0-1/bin:$PATH"
 	elif [[ -f /.dockerenv ]]; then
 		export PROJ_ROOT="/repo"
 		export VERDI_HOME="/build/verdi/"

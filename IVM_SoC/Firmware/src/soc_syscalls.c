@@ -68,6 +68,8 @@ void* _sbrk(ptrdiff_t incr)
 
 int _write(int file, const char* ptr, int len) 
 	{
+		uart_putc('W');
+		asm volatile ("nop");
 		for (int i = 0; i < len; i++)
 			{
 				uart_putc(ptr[i]);
@@ -195,13 +197,13 @@ void _exit(int status)
 		__asm__ volatile (".word 0xFFFFFFFF");
 	}
 
-	int puts(const char *s) 
-		{
-			uart_print(s);
-			uart_putc('\n');
-			asm volatile ("nop");
-			return 1;
-		}	
+	// int puts(const char *s) 
+	// 	{
+	// 		uart_print(s);
+	// 		uart_putc('\n');
+	// 		asm volatile ("nop");
+	// 		return 1;
+	// 	}	
 
 	// size_t fwrite(const void *ptr, size_t size, size_t nmemb, FILE *stream) 
 	// 	{
@@ -210,16 +212,16 @@ void _exit(int status)
 	// 		return nmemb;
 	// 	}
 
-	int printf(const char *fmt, ...) 
-		{
-			char buf[256];
-			va_list args;
-			va_start(args, fmt);
-			int len = vsiprintf(buf, fmt, args);
-			va_end(args);
-			uart_print(buf);
-			return len;
-		}
+	// int printf(const char *fmt, ...) 
+	// 	{
+	// 		char buf[256];
+	// 		va_list args;
+	// 		va_start(args, fmt);
+	// 		int len = vsiprintf(buf, fmt, args);
+	// 		va_end(args);
+	// 		uart_print(buf);
+	// 		return len;
+	// 	}
 
 #ifdef __cplusplus
 }

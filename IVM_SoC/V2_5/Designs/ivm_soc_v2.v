@@ -52,7 +52,7 @@ module ivm_soc_v2 (
 	input  flash_io3_di
 );
 
-localparam i_cache_slice_size 	= 4*1024		;
+localparam i_cache_slice_size 	= 16*1024		;
 localparam d_cache_slice_size 	= 64*1024		;
 localparam l2_cache_slice_size	= 256*1024	;
 localparam l2_is_64bit					= 1;
@@ -108,7 +108,9 @@ wire 	cache_access;
 reg 	cache_access_ff;
 
 // assign cache_access = (mem_addr >= 32'h0003C000) && (mem_addr < 32'h00040000);
-assign cache_access	= (mem_addr >= (l2_cache_slice_size - d_cache_slice_size) && (mem_addr < l2_cache_slice_size));
+// BOZO: Trying to make D$ fail so that I can get D$ Write Back working. IVM: 09/13/2026
+// assign cache_access	= ((mem_addr >= (l2_cache_slice_size - d_cache_slice_size) && (mem_addr < l2_cache_slice_size))) && data_enable;
+assign cache_access	= (mem_addr < l2_cache_slice_size) && data_enable;	// Does this work to produce a fail?
 
 always @(posedge clk, negedge resetn) begin
 	if (~resetn)

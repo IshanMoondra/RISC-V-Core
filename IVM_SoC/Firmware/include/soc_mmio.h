@@ -7,6 +7,7 @@ extern "C"
 	{
 #endif
 
+		extern char __image_start;
 		extern char _stack_end;
 		extern char __stack_start;
 		extern char _heap_start;

@@ -33,7 +33,7 @@ always_ff @(posedge clk, negedge rst_n)
 always_ff @(posedge clk, negedge rst_n)
     if (~rst_n)
         begin
-            baud_rate <= 50;    // Changing from 1000 to 50, to speed up sim times. 
+            baud_rate <= 16;    // Changing from 1000 to 50, to speed up sim times. 
             transmit_buffer <= 0;
         end
     else if (baud_we)

@@ -123,15 +123,15 @@ always_ff @( posedge clk, negedge rst_n )
 always_comb
     begin
         casex ({~(branch), pc_opsel})
-            JAL:    branch_pc <= uj_pc;
-            JALR:   branch_pc <= i_pc;
-            BEQ:    branch_pc <= sb_pc;
-            BNE:    branch_pc <= sb_pc;
-            BLT:    branch_pc <= sb_pc;
-            BGT:    branch_pc <= sb_pc;
-            BLTU:   branch_pc <= sb_pc;
-            BGTU:   branch_pc <= sb_pc;
-            default: branch_pc <= normal_pc;
+            JAL:    branch_pc = uj_pc;
+            JALR:   branch_pc = i_pc;
+            BEQ:    branch_pc = sb_pc;
+            BNE:    branch_pc = sb_pc;
+            BLT:    branch_pc = sb_pc;
+            BGT:    branch_pc = sb_pc;
+            BLTU:   branch_pc = sb_pc;
+            BGTU:   branch_pc = sb_pc;
+            default: branch_pc = normal_pc;
             // default: branch_pc <= 0;
         endcase
     end

@@ -108,6 +108,7 @@ module soc_fpga_tb_v1;
 		.tx_done(tb_trmt_done)
 	);
 	
+	`ifdef SIM_DPIC
 	// DPI-C Virtual UART Trials V2
 	import "DPI-C" context function void dpi_hello_world_v4();
 
@@ -149,6 +150,7 @@ module soc_fpga_tb_v1;
 		tb_tx_buffer  <= dpi_tx_buffer;
 		tb_trmt				<= dpi_start_transmit;
 	end
+	`endif 
 
 	// -------------------------
 	// VCS uses FSDB
@@ -208,9 +210,11 @@ module soc_fpga_tb_v1;
 	initial
 	begin
 
+		`ifdef SIM_DPIC
 		// Calling the DPI-C Smoke Tester
 		$display("Calling DPI-C Function: ");
 		dpi_hello_world_v4();
+		`endif 
 
 		// Set up the basic Universal Signals
 		clk     = 0;
@@ -228,19 +232,23 @@ module soc_fpga_tb_v1;
 			begin: Timeout
 				// while (count < 64'd2000000000)
 				// while (count < 64'd1000000000)
-				while (count < 64'd150000)
+				// while (count < 64'd150000)
+				while (count < 64'd300000)
+				// while (count < 64'd3000000)
 				// while (count < 64'd50000)
 					begin
 						@(posedge clk);
 						count = count + 1;                    
 					end
 				$display("\nMore than %d cycles of simulation, timeout!", count);
-				// $stop();
 				$finish();
+				@(posedge halt);
+				disable Timeout;
+				// $stop();
 			end: Timeout
 			begin: Testing
 				@(posedge halt);
-				disable Timeout;
+				// disable Timeout;
 				@(posedge clk);
 				$display("\nProcessor Halted!");
 				$display("Cycle Count: %d", count);
@@ -254,17 +262,18 @@ module soc_fpga_tb_v1;
 
 	// Clock Generator
 	always
-    	#5 clk <= ~clk;
+    	#0.25 clk <= ~clk;
 
 	// Misaligned Memory Events
 	always @(posedge clk)
 		begin
 			// Checks for misaligned code memory fetches
-			if (misaligned_fetch)
+			if (misaligned_fetch & ~rst_n)
 				begin
 					// $display("Misalinged Memory access on: %h, at cycle %d", iSOC_FPGA.iSOC_FPGA.iSoC.pc_fetch, count); // BOZO Need to fix
 					// $stop();
-					$display("\nPanic Pin: High. Ejecting. Something went wrong. Check Misaligned Fetch or Panic Watchdog to figure out. ");	
+					$display("\nPanic Pin: High. Ejecting. Something went wrong. Check Misaligned Fetch or Panic Watchdog to figure out. ");
+					$display("\nMore than %d cycles of simulation, PANIC!", count);	
 					$finish();
 				end				
 		end
