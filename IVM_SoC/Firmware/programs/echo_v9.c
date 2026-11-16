@@ -10,10 +10,15 @@ void dump_stream(uint8_t *p, int dump_size)
 	{
     for (int i = 0; i < dump_size; i += 4) {
       uart_print("\n");  
+			asm volatile ("nop");
 			uart_print_hex32((uint32_t)(p+i));
+			asm volatile ("nop");
 			uart_print(":");
+			asm volatile ("nop");
 			uart_print_hex32(*(uint32_t *)(p + i));
-			uart_print("\n");
+			asm volatile ("nop");
+			// uart_print("\n");
+			// asm volatile ("nop");
     }
 	}
 
@@ -45,7 +50,13 @@ void dump_stream(uint8_t *p, int dump_size)
 		// 		uart_print("\n>: ");
 		// 	}
 		
+		// uart_print_hex32(64+32);
+		// uart_putc('\n');
+		// uart_print_hex32(64+33);
+		uart_print("\nJai Gurudev!\n");
+		asm volatile ("nop");
 		dump_stream((uint8_t *)&line_size, 32);
+		asm volatile ("nop");
 		// dump_stream(&__image_start, 32);
 		flag = false;
 		

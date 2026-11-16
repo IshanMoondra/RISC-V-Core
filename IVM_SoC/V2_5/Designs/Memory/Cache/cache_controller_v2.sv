@@ -77,6 +77,7 @@ genvar i_idx, d_idx;
 // Fresh Start: First the BB Pairs
 	logic [31:0]	i_base	[num_i_ways-1:0];
 	logic [31:0]	i_bound	[num_i_ways-1:0];
+
 	logic [31:0]	d_base	[num_d_ways-1:0];
 	logic [31:0]	d_bound	[num_d_ways-1:0];
 
@@ -108,21 +109,48 @@ genvar i_idx, d_idx;
 			dynamic_bound   <= data_store;
 
 // Cache Way Locks
-	logic [num_i_ways-1:0] i_lock;
-	logic [num_d_ways-1:0] d_lock;
-	logic set_i_lock, set_d_lock;   // MMIO Set Lock
-	logic get_i_lock, get_d_lock;   // MMIO Get Lock
+	logic [num_i_ways-1:0] 	i_lock			;
+	logic [num_d_ways-1:0] 	d_lock			;
+	logic [num_i_ways-1:0]	i_valid			;
+	logic [num_d_ways-1:0]	d_valid			;
+	logic [num_d_ways-1:0]	d_dirty			;
+
+	logic set_i_lock		, set_d_lock		;   // MMIO Set Lock
+	logic get_i_lock		, get_d_lock		;   // MMIO Get Lock
+	logic set_i_valid		, get_i_valid		;		// MMIO Set/Get I$ Invalid Ways
+	logic set_d_valid		, get_d_valid		;		// MMIO Set/Get D$ Invalid Ways
+	logic set_d_dirty		,	get_d_dirty		;		// MMIO Set/Get D$ Dirty Ways
 
 	always_ff @(posedge clk, negedge rst_n)
 		if (~rst_n)
 			begin
-				i_lock <= 0;
-				d_lock <= 0;
+				i_lock 		<= 0;
+				d_lock 		<= 0;
+				i_valid		<= 0;
+				d_valid		<= 0;
+				d_dirty		<= 0;
 			end
 		else if (set_i_lock)
-			i_lock <= data_store[num_i_ways-1:0];
+			i_lock 		<= data_store[num_i_ways-1:0];
 		else if (set_d_lock)
-			d_lock <= data_store[num_d_ways-1:0];
+			d_lock 		<= data_store[num_d_ways-1:0];
+		else if (set_i_valid)
+			i_valid		<= data_store[num_i_ways-1:0];
+		else if (set_d_valid)
+			d_valid		<= data_store[num_d_ways-1:0];
+		else if (set_d_dirty)
+			d_dirty		<= data_store[num_d_ways-1:0];
+		else if (|set_i_base)
+			i_valid		<= (i_valid | set_i_base);
+		else if (|set_d_base)
+			begin
+				d_valid		<= (d_valid | set_d_base);
+				d_dirty		<= (d_dirty & ~set_d_base);
+			end
+		else if (cache_enable && ~data_read && |mem_wstrb)
+			// Cacheable Memory Write with Non Zero Byte enables 
+			// implies modified data, meaning cache way is dirty.
+			d_dirty		<= (d_dirty | d_cache_hit); 
 
 // Cache Hit vectors // Combinational Hit/Miss Addr BB Checkers
 	logic [num_i_ways-1:0] i_cache_hit, i_cache_hit_ff;
@@ -133,8 +161,8 @@ genvar i_idx, d_idx;
 	logic fsm_clk_en;
 
 // To update the Base and Bound for Cache Slices
-	logic [num_i_ways-1:0] set_i_base, set_i_bound;
-	logic [num_d_ways-1:0] set_d_base, set_d_bound;
+	logic [num_i_ways-1:0] 	set_i_base, set_i_bound;
+	logic [num_d_ways-1:0] 	set_d_base, set_d_bound;
 
 // Buffers to hold new Base and Bound addresses
 	logic [31:0] 												new_base_instr;
@@ -220,7 +248,7 @@ genvar i_idx, d_idx;
 											.rst_n          (rst_n              	),
 											// Memory Enable/Read/Write Signals
 											.data_enable    (d_cache_hit[d_idx] | d_cache_hit_ff[d_idx] | (d_way_override[d_idx] & use_d_way_override)),
-											.data_read      (data_read | ((~d_way_override[d_idx]) & use_d_way_override)),
+											.data_read      (data_read | ((~d_way_override[d_idx]) & use_d_way_override)),	// Need to add a separate signal to make sure WR_BK reads from the cache.
 											.mem_wstrb      (mem_wstrb          	),
 											// Input Output Buses
 											.ram_store      (d_cache_store      	),
@@ -256,17 +284,17 @@ for (d_idx = 0; d_idx < num_d_ways; d_idx = d_idx + 1)
 		always_ff @(posedge clk, negedge rst_n)
 			if (~rst_n)
 				begin
-					d_base	[d_idx]   <= 32'h00000000;		// D$ Miss works without WB!
-					d_bound	[d_idx]   <= 32'h00000000;
+					d_base	[d_idx]   <= 32'h00000000	;		// D$ Miss works without WB!
+					d_bound	[d_idx]   <= 32'h00000000	;
 				end
 			else if (set_d_base[d_idx])
 				begin
-					d_base	[d_idx]   <= base_buffer_data;
+					d_base	[d_idx]   <= base_buffer_data	;
 					d_bound	[d_idx]   <= bound_buffer_data;
 				end
 			
-			// D$ BB Checker
-			assign d_cache_hit[d_idx] = (data_address >= d_base[d_idx]) && (data_address < d_bound[d_idx]);
+		// D$ BB Checker: Address range hit only counts when cache way is valid. 
+		assign d_cache_hit[d_idx] = ((data_address >= d_base[d_idx]) && (data_address < d_bound[d_idx]) & d_valid[d_idx]);
 
 	end			: D$_BB_Generator
 	
@@ -464,7 +492,7 @@ for (d_idx = 0; d_idx < num_d_ways; d_idx = d_idx + 1)
 				d_cache_addr        = (cache_enable | cache_enable_ff) ? (data_address) : (32'h0);
 
 				// L2 Clock Gater
-				l2_clock_enable				= 0;
+				l2_clock_enable			= 0;
 				
 				fsm_clk_en          = 0;
 				
@@ -523,6 +551,7 @@ for (d_idx = 0; d_idx < num_d_ways; d_idx = d_idx + 1)
 								set_base_buffer_data 	= 1;
 								new_base_data					= {new_page_data, {d_addr_width{1'b0}}};
 								d_way_override				= 1;
+								update_l2_address			= 1;
 							end
 						else if (i_cache_miss_active)
 							begin
@@ -534,12 +563,18 @@ for (d_idx = 0; d_idx < num_d_ways; d_idx = d_idx + 1)
 				WR_BK  : 
 					begin
 						// BOZO: No Write Back for now, will get to it later. 
-						l2_clock_enable	= 1;
-						iNEXT_STATE = (LOCK_BB); // Directly going to Lock BB for now, will come back Write Back
+						l2_clock_enable				= 1;
+						d_way_override 				= 1;
+						clr_fetch_count_data	= 0;
+						enable_counter_data		= 1;
+						if (d_valid[d_way_override] & d_dirty[d_way_override])
+							iNEXT_STATE = (fetch_count_data == d_words_size) ? (LOCK_BB) : (WR_BK);													
+						else
+							iNEXT_STATE = (LOCK_BB); // Directly going to Lock BB for now, will come back Write Back
 					end
 				LOCK_BB :
 					begin
-						iNEXT_STATE        	= FETCH;
+						iNEXT_STATE        	= FETCH;		// Add mode bit here to skip Fetch state for ops where dirty data is written back but cache page is not evicted.
 						update_l2_address  	= 1;
 						l2_clock_enable			= 1;
 					end

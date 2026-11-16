@@ -65,6 +65,9 @@ $SOC_HOME/Designs/Memory/SRAMs/saduvssd8ULTRALOW1p32768x64m16b8w1c1p0d0l0rm3sdrw
 $SOC_HOME/Designs/Memory/Cache/i_cache_v2.sv
 $SOC_HOME/Designs/Memory/Cache/d_cache_v2.sv
 
+### Flat SRAM Memory Model
+$SOC_HOME/Designs/Memory/Cache/flat_cache_v1.sv
+
 ### L2 Caches
 $SOC_HOME/Designs/Memory/Cache/level_2_cache_v1.sv
 

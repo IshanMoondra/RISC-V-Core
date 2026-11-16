@@ -9,7 +9,8 @@ Also, a good spot to benchmark system performance for embedded workloads.
 module l2_cache_v1
 	#(
 		parameter int l2_slice_size = 262144,	// 256KB
-		parameter int l2_64bit			= 1
+		parameter int l2_64bit			= 1,
+		parameter int	flat_memory		= 0
 	)
 	(
 		// Universal Signals
@@ -68,13 +69,23 @@ saduvssd8ULTRALOW1p32768x64m16b8w1c1p0d0l0rm3sdrw11_core l2_sram
 
 initial
 	begin
-		string firmware_file;	// Just holds the string of the file path, not a real memory copy.
-		if (!$value$plusargs("L2_HEX=%s", firmware_file))
+		if (flat_memory == 0)
 			begin
-				firmware_file = "/raid2/IVM_SOC/Tapeout_V1/RISC-V-Core/IVM_SoC/Firmware/build/hex/l2_firmware.hex";
+				string firmware_file;	// Just holds the string of the file path, not a real memory copy.
+				if (!$value$plusargs("L2_HEX=%s", firmware_file))
+					begin
+						firmware_file = "/raid2/IVM_SOC/Tapeout_V1/RISC-V-Core/IVM_SoC/Firmware/build/hex/l2_firmware.hex";
+					end
+				$display("Loading Hex file for L2: %s", firmware_file);
+				$readmemh(firmware_file, l2_sram.ram_core);
 			end
-		$display("Loading Hex file for L2: %s", firmware_file);
-		$readmemh(firmware_file, l2_sram.ram_core);
+		else if (flat_memory == 1)
+			$display("Flat Memory parameter is set, not populating L2 Cache with Program Hex.");
+		else
+			begin
+				$display("Flat Memory Paramter is unknown, please check.");
+				$fatal("Unknown Flat Memory Parameter is passed, please check SOC level localparams.");
+			end
 	end
 
 endmodule

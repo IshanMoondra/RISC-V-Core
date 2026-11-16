@@ -52,7 +52,9 @@ module ivm_soc_v2 (
 	input  flash_io3_di
 );
 
-localparam i_cache_slice_size 	= 16*1024		;
+localparam flat_memory_model		= 1;
+localparam flat_cache_dis_collision	= 1;
+localparam i_cache_slice_size 	= 8*1024		;
 localparam d_cache_slice_size 	= 64*1024		;
 localparam l2_cache_slice_size	= 256*1024	;
 localparam l2_is_64bit					= 1;
@@ -97,6 +99,7 @@ wire	[1:0] flash_output;
 wire 	[31:0] spimem_rdata;
 wire 	[31:0] ram_rdata;
 wire 	[31:0] cc_rdata;
+wire 	[31:0] fm_rdata;
 wire 				 watchdog_panic;
 wire  			 dis_sram_gater;
 wire 	[31:0] perfmons_rdata;
@@ -108,9 +111,10 @@ wire 	cache_access;
 reg 	cache_access_ff;
 
 // assign cache_access = (mem_addr >= 32'h0003C000) && (mem_addr < 32'h00040000);
+// assign cache_access	= ((mem_addr >= (l2_cache_slice_size - d_cache_slice_size) && (mem_addr < l2_cache_slice_size)));
 // BOZO: Trying to make D$ fail so that I can get D$ Write Back working. IVM: 09/13/2026
 // assign cache_access	= ((mem_addr >= (l2_cache_slice_size - d_cache_slice_size) && (mem_addr < l2_cache_slice_size))) && data_enable;
-assign cache_access	= (mem_addr < l2_cache_slice_size) && data_enable;	// Does this work to produce a fail?
+assign cache_access	= ((mem_addr < l2_cache_slice_size)) && data_enable;	// Does this work to produce a fail??
 
 always @(posedge clk, negedge resetn) begin
 	if (~resetn)
@@ -118,6 +122,14 @@ always @(posedge clk, negedge resetn) begin
 	else
 		cache_access_ff <= cache_access;
 end
+
+// Can work to add assertions later for the illegal address access problem.
+// always @(posedge clk) 
+// 	begin
+// 		if (data_enable &&
+// 			(mem_addr < (l2_cache_slice_size - d_cache_slice_size)))
+// 			$fatal(1, "BAD ACCESS: %08x", mem_addr);
+// 	end
 
 // Flip Flops to allow correct peripheral to speak on the Mem read Bus
 wire 	[31:0] mmio_vector;
@@ -201,15 +213,18 @@ assign mem_rdata = 	(iomem_valid_ff && iomem_ready_ff)	? iomem_rdata_ff 						:
 										mmio_vector_ff[2]	 									? uart_rdata_ff 						:
 										mmio_vector_ff[1]	 									? cc_rdata_ff 							: 
 										mmio_vector_ff[0]	 									? mmio_data_fetch_ff 				: 
-										cache_access_ff		 									? cc_rdata	 								:
+										cache_access_ff		 									? (flat_memory_model == 0) ? (cc_rdata)	:	(fm_rdata) :
 										0;
+										// 32'hDEADBEEF;
 
-assign gated_clk = clk & core_clk_en;
+assign gated_clk = (flat_memory_model == 0) ? (clk & core_clk_en) : (clk);
 
 // Wires for IVM RISC V 32 Core
 // Code Fetch Stage
 wire [31:0] pc_fetch;
 wire [31:0] instruction;
+wire [31:0] instruction_cache_control;
+wire [31:0] instruction_flat_memory;
 // Data Memory Interface
 wire [31:0] data_addr;
 wire [31:0] data_store;
@@ -231,6 +246,9 @@ wire non_nop_retired;
 // Stall only when talking to slow IO // To be implemented	
 assign stall 	= 0;
 assign busy 	= stall;	
+
+// Under Flat Memory Model case, use the flat memory bus, not the real cache thing.
+assign instruction = (flat_memory_model == 0) ? (instruction_cache_control) : (instruction_flat_memory);
 
 // IVM RISC V Core: 5 Stage In Order
 rv32_cpu_top iCPU
@@ -279,15 +297,16 @@ cache_controller_v2 #(
 		.rst_n(resetn),
 		// I-Cache Bus
 		.pc_fetch(pc_fetch),
-		.code_fetch(instruction),
+		// .code_fetch(instruction),
+		.code_fetch(instruction_cache_control),
 		// MMIO Interfacing + D-Cache Data/Address Bus
 		.data_address(cc_mem_addr),
 		.data_store(mem_wdata),
 		.data_fetch(cc_rdata),
 		.mem_wstrb(mem_wstrb),
 		.data_read(data_read),
-		.cache_enable(cache_access),
-		.cache_enable_ff(cache_access_ff),
+		.cache_enable(cache_access & (flat_memory_model == 0)),
+		.cache_enable_ff(cache_access_ff & (flat_memory_model == 0)),
 		.mmio_enable(mmio_vector[1]),
 		// Unified L2 Interfacing IO
 		.l2_cache_miss(1'b0),					// Connected to 0, FEATURE DEFERRED
@@ -312,7 +331,8 @@ assign l2_gated_clock = clk & l2_clock_enable;
 // Unifined L2 Cache Instantiation
 l2_cache_v1 #(
 		.l2_slice_size	(l2_cache_slice_size	),
-		.l2_64bit				(l2_is_64bit					)
+		.l2_64bit				(l2_is_64bit					),
+		.flat_memory		(flat_memory_model		)
 	) iL2Cache (
 		// Universal Signals
 		.clk(l2_gated_clock),	// Clock Gating ENABLED
@@ -326,6 +346,33 @@ l2_cache_v1 #(
 		.ram_store(l2_store),
 		.ram_fetch(l2_fetch)
 	);
+
+generate if (flat_memory_model == 1)
+	begin	:	FLAT_MEMORY_MODEL 
+
+		flat_cache_v1 #(
+			.flat_cache_size(l2_cache_slice_size),
+			.disable_collision(flat_cache_dis_collision)
+		)	iFlat_Mem_Model	(
+			// Universal Signals
+			.clk(clk),
+			.rst_n(resetn),
+			// Byte Mask/Enables
+			.data_enable(cache_access & (flat_memory_model == 1)),
+			.data_enable_ff(cache_access_ff & (flat_memory_model == 1)),
+			.data_read(data_read),
+			.data_wstrb(mem_wstrb),
+			// Data to/from Core
+			.data_address(cc_mem_addr),
+			.data_store(mem_wdata),
+			.data_fetch(fm_rdata),
+			// Data to Instruction Fetch
+			.instr_address(pc_fetch),
+			.instr_fetch(instruction_flat_memory)
+		);
+
+	end	:	FLAT_MEMORY_MODEL
+endgenerate
 
 // Wires for Pin Muxing of the QSPI Interface
 wire spi_csb;
