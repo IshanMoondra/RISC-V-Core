@@ -20,6 +20,7 @@ RUN apt-get update && \
       python3 \
       libfl2 \
       libfl-dev \
+			liblz4-dev \
       zlib1g \
       zlib1g-dev \
       libgoogle-perftools-dev \
@@ -56,6 +57,7 @@ RUN apt-get update && \
       build-essential \
       perl \
       libfl2 \
+			liblz4-dev \
       zlib1g \
 			zlib1g-dev \
 			ccache \
@@ -100,10 +102,11 @@ RUN echo "Detected architecture: $TARGETARCH" && \
 # ============================================================
 RUN mkdir -p /in /out /tools /repo
 
-COPY build_v2.sh /tools/build_v2.sh
-COPY bin_to_hex_v2.py /tools/bin_to_hex_v2.py
+# Copied files no longer needed, everything is mounted at the /repo/ itself.
+# COPY build_v2.sh /tools/build_v2.sh
+# COPY bin_to_hex_v2.py /tools/bin_to_hex_v2.py
 
-RUN chmod +x /tools/*.sh
+RUN chmod +x /repo/RISC-V-Core/IVM_SoC/Firmware/tools/*
 
 WORKDIR /tools
 

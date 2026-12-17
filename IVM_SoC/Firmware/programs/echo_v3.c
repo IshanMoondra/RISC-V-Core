@@ -6,8 +6,6 @@
 #define CMD_BUF_SIZE   	32
 #define ARGS_BUF_SIZE  	96
 
-using namespace std;
-
 // Main Function
 	int main()
 	{

@@ -17,7 +17,20 @@
  *
  */
 
-module ivm_soc_v2 (
+module ivm_soc_v2 
+	#(
+		parameter integer flat_memory_model					= 1,
+		parameter integer flat_cache_dis_collision	= 1,
+		parameter integer i_cache_slice_size 	= 8*1024		,
+		parameter integer d_cache_slice_size 	= 64*1024		,
+		parameter integer l2_cache_slice_size	= 256*1024	,
+		parameter integer l2_is_64bit					= 1,
+		parameter integer i_cache_ways				= 2,
+		parameter integer d_cache_ways				= 1,
+		parameter integer i_cache_policy			= 1,
+		parameter integer d_cache_policy			= 1
+	)
+	(
 	input clk,
 	input resetn,
 	output wire halt,
@@ -52,16 +65,17 @@ module ivm_soc_v2 (
 	input  flash_io3_di
 );
 
-localparam flat_memory_model		= 1;
-localparam flat_cache_dis_collision	= 1;
-localparam i_cache_slice_size 	= 8*1024		;
-localparam d_cache_slice_size 	= 64*1024		;
-localparam l2_cache_slice_size	= 256*1024	;
-localparam l2_is_64bit					= 1;
-localparam i_cache_ways					= 2;
-localparam d_cache_ways					= 1;
-localparam i_cache_policy				= 1;
-localparam d_cache_policy				= 1;
+// Made all of these localparams as global ones.
+// localparam flat_memory_model		= 1;
+// localparam flat_cache_dis_collision	= 1;
+// localparam i_cache_slice_size 	= 8*1024		;
+// localparam d_cache_slice_size 	= 64*1024		;
+// localparam l2_cache_slice_size	= 256*1024	;
+// localparam l2_is_64bit					= 1;
+// localparam i_cache_ways					= 2;
+// localparam d_cache_ways					= 1;
+// localparam i_cache_policy				= 1;
+// localparam d_cache_policy				= 1;
 
 wire mem_valid;
 wire mem_ready;

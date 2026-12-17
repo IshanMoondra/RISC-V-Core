@@ -19,7 +19,19 @@
 
 `timescale 1 ns / 1 ps
 
-module soc_fpga_tb_v1;
+module soc_fpga_tb_v1#(
+		parameter int flat_memory_model					= 1,
+		parameter int flat_cache_dis_collision	= 1,
+		parameter int i_cache_slice_size 	= 8*1024		,
+		parameter int d_cache_slice_size 	= 64*1024		,
+		parameter int l2_cache_slice_size	= 256*1024	,
+		parameter int l2_is_64bit					= 1,
+		parameter int i_cache_ways				= 2,
+		parameter int d_cache_ways				= 1,
+		parameter int i_cache_policy			= 1,
+		parameter int d_cache_policy			= 1
+	)
+	();
 
 	reg clk;
 	reg rst_n;
@@ -62,20 +74,31 @@ module soc_fpga_tb_v1;
 	wire flash_io3;
 
 	// Instantiate the Icebreaker with the SPI Flash
-	soc_fpga iSOC_FPGA 
-	(
-		.clk      (clk      ),
-		.resetn	  (rst_n	),
-		.halt	  (halt		),
-		.misaligned_fetch(misaligned_fetch),
-		.ser_rx   (ser_rx   ),
-		.ser_tx   (ser_tx   ),
-		.flash_csb(flash_csb),
-		.flash_clk(flash_clk),
-		.flash_io0(flash_io0),
-		.flash_io1(flash_io1),
-		.flash_io2(flash_io2),
-		.flash_io3(flash_io3)
+	soc_fpga #(
+			.flat_memory_model				(flat_memory_model				),
+			.flat_cache_dis_collision	(flat_cache_dis_collision	),
+			.i_cache_slice_size				(i_cache_slice_size				),
+			.d_cache_slice_size				(d_cache_slice_size				),
+			.l2_cache_slice_size			(l2_cache_slice_size			),
+			.l2_is_64bit							(l2_is_64bit							),
+			.i_cache_ways							(i_cache_ways							),
+			.d_cache_ways							(d_cache_ways							),
+			.i_cache_policy						(i_cache_policy						),
+			.d_cache_policy						(d_cache_policy						)
+		) iSOC_FPGA 
+		(
+			.clk      				(clk      				),
+			.resetn	  				(rst_n						),
+			.halt	  					(halt							),
+			.misaligned_fetch	(misaligned_fetch	),
+			.ser_rx   				(ser_rx   				),
+			.ser_tx   				(ser_tx   				),
+			.flash_csb				(flash_csb				),
+			.flash_clk				(flash_clk				),
+			.flash_io0				(flash_io0				),
+			.flash_io1				(flash_io1				),
+			.flash_io2				(flash_io2				),
+			.flash_io3				(flash_io3				)
 		);
 
 	// spiflash spiflash (
@@ -233,8 +256,8 @@ module soc_fpga_tb_v1;
 				// while (count < 64'd2000000000)
 				// while (count < 64'd1000000000)
 				// while (count < 64'd150000)
-				while (count < 64'd300000)
-				// while (count < 64'd3000000)
+				// while (count < 64'd300000)
+				while (count < 64'd3000000)
 				// while (count < 64'd50000)
 					begin
 						@(posedge clk);
@@ -262,7 +285,8 @@ module soc_fpga_tb_v1;
 
 	// Clock Generator
 	always
-    	#0.25 clk <= ~clk;
+		// #0.25 clk <= ~clk;
+		#5 clk <= ~clk;
 
 	// Misaligned Memory Events
 	always @(posedge clk)

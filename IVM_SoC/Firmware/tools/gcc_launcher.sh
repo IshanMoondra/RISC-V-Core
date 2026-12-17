@@ -49,21 +49,42 @@ SOURCE_FILE=$1
 BASENAME=$(basename "$SOURCE_FILE")
 shift 1
 
-EXTRA_FLAGS="$@"
+FLAT_MEMORY_MODE=0
+EXTRA_FLAGS=()
+
+while [[ $# -gt 0 ]]; do
+	case "$1" in
+		--flat-memory)
+			FLAT_MEMORY_MODE=1
+			shift
+			;;
+		*)
+		EXTRA_FLAGS+=("$1")
+		shift
+		;;
+	esac
+done
+
+BUILD_FLAGS=()
+
+if [[ $FLAT_MEMORY -eq 1 ]]; then
+	BUILD_FLAGS+=(--flat-memory)
+fi
 
 # ---------------------------------------------------------------------------
 # Run GCC build
 # ---------------------------------------------------------------------------
 
-$FW_ROOT/tools/build_v2.sh \
-	$IN_DIR/programs/"$BASENAME" \
-	-o $OUT_DIR/"${BASENAME%.*}.hex" \
+"$FW_ROOT/tools/build_v2.sh" \
+	"$IN_DIR/programs/$BASENAME" \
+	-o "$OUT_DIR/${BASENAME%.*}.hex" \
 	$LINKER \
 	$ISA \
 	$OPT \
 	$INCLUDES \
-	$EXTRA_FLAGS \
-	$IN_DIR/src/*.c \
+	"${BUILD_FLAGS[@]}" \
+	"${EXTRA_FLAGS[@]}" \
+	"$IN_DIR"/src/*.c
 
 # ---------------------------------------------------------------------------
 # Organize output artifacts

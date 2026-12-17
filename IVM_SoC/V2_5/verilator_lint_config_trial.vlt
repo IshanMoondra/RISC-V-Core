@@ -1,0 +1,41 @@
+// Title	: Verilator Lint Configuration File
+// Date	: 15th December 2026
+// Author: Ishan Moondra
+// Notes	:
+// This file sets a bunch of parameters/features
+// for Verilator's compile with/without DPI step. 
+// The parameters allow us to tweak various 
+// various linting rules of Verilator, 
+// allowing for a clean way to see allowing warnings. 
+
+`verilator_config
+
+// General lint suppressions
+lint_off -rule EOFNEWLINE
+lint_off -rule SYNCASYNCNET
+
+// Case statement warnings
+lint_off -rule CASEINCOMPLETE
+lint_off -rule CASEOVERLAP
+lint_off -rule CASEX
+
+// Unused / undriven signals
+lint_off -rule UNUSEDSIGNAL
+lint_off -rule UNUSEDPARAM
+lint_off -rule UNDRIVEN
+
+// Coding style
+lint_off -rule BLKSEQ
+lint_off -rule DECLFILENAME
+
+// Width warnings
+lint_off -rule WIDTHEXPAND
+lint_off -rule WIDTHTRUNC
+
+// Connectivity
+lint_off -rule PINCONNECTEMPTY
+lint_off -rule PINMISSING
+
+// Miscellaneous
+lint_off -rule IMPLICIT
+lint_off -rule TIMESCALEMOD

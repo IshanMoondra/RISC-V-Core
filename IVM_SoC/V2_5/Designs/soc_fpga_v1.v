@@ -18,23 +18,35 @@
  */
 `timescale 1 ns / 1 ps
 
-module soc_fpga (
-	input clk,
-	input resetn, //sunmiao
-	output wire halt, //IshanMoondra 
-	output wire misaligned_fetch,
+module soc_fpga #(
+		parameter integer flat_memory_model					= 1,
+		parameter integer flat_cache_dis_collision	= 1,
+		parameter integer i_cache_slice_size 	= 8*1024		,
+		parameter integer d_cache_slice_size 	= 64*1024		,
+		parameter integer l2_cache_slice_size	= 256*1024	,
+		parameter integer l2_is_64bit					= 1,
+		parameter integer i_cache_ways				= 2,
+		parameter integer d_cache_ways				= 1,
+		parameter integer i_cache_policy			= 1,
+		parameter integer d_cache_policy			= 1
+	) 
+	(
+		input clk,
+		input resetn, //sunmiao
+		output wire halt, //IshanMoondra 
+		output wire misaligned_fetch,
 
-	output ser_tx,
-	input ser_rx,
+		output ser_tx,
+		input ser_rx,
 
-	output flash_csb,
-	output flash_clk,
+		output flash_csb,
+		output flash_clk,
 
-	inout flash_io0,
-	inout flash_io1,
-	inout flash_io2,
-	inout flash_io3
-);
+		inout flash_io0,
+		inout flash_io1,
+		inout flash_io2,
+		inout flash_io3
+	);
 
 	wire rst_n;
 
@@ -71,35 +83,46 @@ module soc_fpga (
 	assign flash_io3_di = flash_io3;
 
 
-	icebreaker_v1 iSoC_FPGA 
-	(
-		.clk          (clk         ),
-		// .resetn       (rst_n	   ),
-		.resetn       (resetn      ),
-		.halt(halt),
-		.misaligned_fetch(misaligned_fetch),
+	icebreaker_v1 #(
+			.flat_memory_model				(flat_memory_model				),
+			.flat_cache_dis_collision	(flat_cache_dis_collision	),
+			.i_cache_slice_size				(i_cache_slice_size				),
+			.d_cache_slice_size				(d_cache_slice_size				),
+			.l2_cache_slice_size			(l2_cache_slice_size			),
+			.l2_is_64bit							(l2_is_64bit							),
+			.i_cache_ways							(i_cache_ways							),
+			.d_cache_ways							(d_cache_ways							),
+			.i_cache_policy						(i_cache_policy						),
+			.d_cache_policy						(d_cache_policy						)
+		) iSoC_FPGA 
+		(
+			.clk          (clk         ),
+			// .resetn       (rst_n	   ),
+			.resetn       (resetn      ),
+			.halt(halt),
+			.misaligned_fetch(misaligned_fetch),
 
-		.ser_tx       (ser_tx      ),
-		.ser_rx       (ser_rx      ),
+			.ser_tx       (ser_tx      ),
+			.ser_rx       (ser_rx      ),
 
-		.flash_csb    (flash_csb   ),
-		.flash_clk    (flash_clk   ),
+			.flash_csb    (flash_csb   ),
+			.flash_clk    (flash_clk   ),
 
-		.flash_io0_oe (flash_io0_oe),
-		.flash_io1_oe (flash_io1_oe),
-		.flash_io2_oe (flash_io2_oe),
-		.flash_io3_oe (flash_io3_oe),
+			.flash_io0_oe (flash_io0_oe),
+			.flash_io1_oe (flash_io1_oe),
+			.flash_io2_oe (flash_io2_oe),
+			.flash_io3_oe (flash_io3_oe),
 
-		.flash_io0_do (flash_io0_do),
-		.flash_io1_do (flash_io1_do),
-		.flash_io2_do (flash_io2_do),
-		.flash_io3_do (flash_io3_do),
+			.flash_io0_do (flash_io0_do),
+			.flash_io1_do (flash_io1_do),
+			.flash_io2_do (flash_io2_do),
+			.flash_io3_do (flash_io3_do),
 
-		.flash_io0_di (flash_io0_di),
-		.flash_io1_di (flash_io1_di),
-		.flash_io2_di (flash_io2_di),
-		.flash_io3_di (flash_io3_di)
-	);
+			.flash_io0_di (flash_io0_di),
+			.flash_io1_di (flash_io1_di),
+			.flash_io2_di (flash_io2_di),
+			.flash_io3_di (flash_io3_di)
+		);
 
 endmodule
 

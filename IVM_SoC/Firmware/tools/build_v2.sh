@@ -16,29 +16,34 @@ fi
 INPUT_FILES=()
 OUTPUT_FILE=""
 BYTE_MODE=0
+FLAT_MEMORY_MODE=0
 GCC_FLAGS=""
 
 # --- Parse arguments ---------------------------------------------------------
 
 while [[ $# -gt 0 ]]; do
-    case "$1" in
-        -o)
-            OUTPUT_FILE="$2"
-            shift 2
-            ;;
-        -byte)
-            BYTE_MODE="$2"
-            shift 2
-            ;;
-        -*)
-            GCC_FLAGS+=" $1"
-            shift 1
-            ;;
-        *)
-            INPUT_FILES+=("$1")
-            shift 1
-            ;;
-    esac
+	case "$1" in
+		-o)
+			OUTPUT_FILE="$2"
+			shift 2
+			;;
+		-byte)
+			BYTE_MODE="$2"
+			shift 2
+			;;
+		--flat-memory)
+			FLAT_MEMORY_MODE=1
+			shift 
+			;;
+		-*)
+			GCC_FLAGS+=" $1"
+			shift 1
+			;;
+		*)
+			INPUT_FILES+=("$1")
+			shift 1
+			;;
+	esac
 done
 
 if [ ${#INPUT_FILES[@]} -eq 0 ]; then
@@ -111,9 +116,9 @@ riscv-none-elf-nm -n "$OUT_DIR/$ELF" > "$OUT_DIR/$SYM"
 
 echo "Running hex conversion..."
 if [ -n "$OUTPUT_FILE" ]; then
-    python3 $FW_ROOT/tools/bin_to_hex_v2.py "$OUT_DIR/$BIN" -o "$OUTPUT_FILE" -l2_64bit 0 -byte 0
+    python3 $FW_ROOT/tools/bin_to_hex_v2.py "$OUT_DIR/$BIN" -o "$OUTPUT_FILE" -l2_64bit "$(( ! FLAT_MEMORY_MODE ))" -byte "$BYTE_MODE"
 else
-    python3 $FW_ROOT/tools/bin_to_hex_v2.py "$OUT_DIR/$BIN" -l2_64bit 1
+    python3 $FW_ROOT/tools/bin_to_hex_v2.py "$OUT_DIR/$BIN" -l2_64bit "$(( ! FLAT_MEMORY_MODE ))" -byte "$BYTE_MODE"
 fi
 
 # mv "$PROJ_ROOT"/l2_*.hex $OUT_DIR/

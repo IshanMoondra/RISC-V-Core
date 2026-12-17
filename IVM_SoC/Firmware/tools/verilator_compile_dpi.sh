@@ -12,6 +12,8 @@ fi
 
 VERILATOR_BUILD="$VERILATOR_BUILD_ROOT/verilator_build"
 FILELIST="$SOC_HOME/design_files_v2.f"
+SOC_CONFIG="$SOC_HOME/soc_config_trial.f"
+LINT_CONFIG="$SOC_HOME/verilator_lint_config_trial.vlt"
 DPI_DIR="$SOC_HOME/dpi"
 
 mkdir -p "$VERILATOR_BUILD"
@@ -25,6 +27,8 @@ echo "[INFO] Running Verilator with DPI-C and FST tracing..."
 verilator --cc --exe \
     --trace-fst \
     -f "$FILELIST" \
+		-f "$SOC_CONFIG" \
+		"$LINT_CONFIG" \
     "$FW_ROOT/tools/verilator_sim_main.cpp" \
     "$DPI_DIR"/uart_terminal_v3.c \
     -CFLAGS "-I$DPI_DIR" \
@@ -37,26 +41,8 @@ verilator --cc --exe \
     -Mdir obj_dir \
     -o simv_verilator \
 		--top-module soc_fpga_tb_v1 \
-		-DSIM_VERILATOR \
-		-DSIM_DPIC \
 		--report-unoptflat \
-		-Wno-EOFNEWLINE \
-		-Wno-SYNCASYNCNET \
-		-Wno-CASEINCOMPLETE \
-		-Wno-CASEOVERLAP \
-		-Wno-CASEX \
-		-Wno-UNUSEDSIGNAL \
-		-Wno-UNUSEDPARAM \
-		-Wno-UNDRIVEN \
-		-Wno-BLKSEQ \
-		-Wno-WIDTHEXPAND \
-		-Wno-WIDTHTRUNC \
-		-Wno-IMPLICIT \
-		-Wno-TIMESCALEMOD \
-		-Wno-DECLFILENAME \
-		-Wno-PINCONNECTEMPTY \
-		-Wno-PINMISSING \
-    2>&1 | tee "$VERILATOR_BUILD/compile.log"
+		2>&1 | tee "$VERILATOR_BUILD/compile.log"
 
 STATUS=${PIPESTATUS[0]}
 

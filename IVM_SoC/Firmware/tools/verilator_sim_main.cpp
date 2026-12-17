@@ -32,8 +32,17 @@ int main(int argc, char** argv) {
             tfp->dump(contextp->time());
         }
 
-        // Advance Verilator internal timing engine by 1 timescale step (1ns)
-        contextp->timeInc(1);
+        // // Advance Verilator internal timing engine by 1 timescale step (1ns)
+        // contextp->timeInc(1);
+
+				// Stop if no more #delays are scheduled in SystemVerilog
+        if (!top->eventsPending()) {
+					break;
+        }
+
+        // Jump straight to the exact timestamp of the next SV #delay (e.g., +250ps)
+        contextp->time(top->nextTimeSlot());
+
     }
 
     // 5. Cleanup and Flush buffers
