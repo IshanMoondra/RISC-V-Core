@@ -220,16 +220,33 @@ end
 assign spimemio_cfgreg_sel 		= mmio_vector_ff[3] && (mem_addr[3:0] == 4'h0);
 assign spi_config_data_fetch 	= (spimemio_cfgreg_sel) ? (spimemio_cfgreg_do) : (0); 
 
-assign mem_rdata = 	(iomem_valid_ff && iomem_ready_ff)	? iomem_rdata_ff 						:
-										mmio_vector_ff[5] 									? gpio_rdata_ff			 				:
-										mmio_vector_ff[4] 									? perfmons_rdata_ff 				:
-										mmio_vector_ff[3] 									? spi_config_data_fetch_ff 	:
-										mmio_vector_ff[2]	 									? uart_rdata_ff 						:
-										mmio_vector_ff[1]	 									? cc_rdata_ff 							: 
-										mmio_vector_ff[0]	 									? mmio_data_fetch_ff 				: 
-										cache_access_ff		 									? (flat_memory_model == 0) ? (cc_rdata)	:	(fm_rdata) :
-										0;
-										// 32'hDEADBEEF;
+generate if (flat_memory_model == 0)
+	begin	: REAL_CACHE_MODE
+		assign mem_rdata = 	(iomem_valid_ff && iomem_ready_ff)	? iomem_rdata_ff 						:
+												mmio_vector_ff[5] 									? gpio_rdata_ff			 				:
+												mmio_vector_ff[4] 									? perfmons_rdata_ff 				:
+												mmio_vector_ff[3] 									? spi_config_data_fetch_ff 	:
+												mmio_vector_ff[2]	 									? uart_rdata_ff 						:
+												mmio_vector_ff[1]	 									? cc_rdata_ff 							: 
+												mmio_vector_ff[0]	 									? mmio_data_fetch_ff 				: 
+												cache_access_ff		 									? cc_rdata									:
+												0;
+												// 32'hDEADBEEF;		
+	end	: REAL_CACHE_MODE
+else
+	begin : FLAT_CACHE_MODE
+		assign mem_rdata = 	(iomem_valid_ff && iomem_ready_ff)	? iomem_rdata_ff 						:
+												mmio_vector_ff[5] 									? gpio_rdata_ff			 				:
+												mmio_vector_ff[4] 									? perfmons_rdata_ff 				:
+												mmio_vector_ff[3] 									? spi_config_data_fetch_ff 	:
+												mmio_vector_ff[2]	 									? uart_rdata_ff 						:
+												mmio_vector_ff[1]	 									? cc_rdata_ff 							: 
+												mmio_vector_ff[0]	 									? mmio_data_fetch_ff 				: 
+												// cache_access			 									? fm_rdata									:
+												cache_access_ff		 									? fm_rdata									:
+												0;
+	end	: FLAT_CACHE_MODE
+endgenerate
 
 assign gated_clk = (flat_memory_model == 0) ? (clk & core_clk_en) : (clk);
 
