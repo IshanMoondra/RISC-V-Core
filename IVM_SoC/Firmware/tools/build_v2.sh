@@ -5,12 +5,12 @@ set -e
 # source /repo/RISC-V-Core/IVM_SoC/Firmware/tools/boot_env.sh
 
 usage() {
-    echo "Usage: $0 input_files... [-o output_file] [-byte 0|1] [gcc_flags...]"
-    exit 1
+	echo "Usage: $0 input_files... [-o output_file] [-byte 0|1] [gcc_flags...]"
+	exit 1
 }
 
 if [ $# -lt 1 ]; then
-    usage
+	usage
 fi
 
 INPUT_FILES=()
@@ -47,7 +47,7 @@ while [[ $# -gt 0 ]]; do
 done
 
 if [ ${#INPUT_FILES[@]} -eq 0 ]; then
-    usage
+	usage
 fi
 
 # --- Expand wildcard patterns inside Docker ---
@@ -55,7 +55,7 @@ expanded=()
 for f in "${INPUT_FILES[@]}"; do
     # This expands patterns like /in/src/*.cpp
     for match in $f; do
-        expanded+=("$match")
+			expanded+=("$match")
     done
 done
 INPUT_FILES=("${expanded[@]}")
@@ -78,19 +78,19 @@ OBJS=()
 
 echo "Compiling sources..."
 for SRC in "${INPUT_FILES[@]}"; do
-    OBJ="$OUT_DIR/$(basename "${SRC%.*}").o"
-    riscv-none-elf-gcc -c $GCC_FLAGS "$SRC" -o "$OBJ"
-    OBJS+=("$OBJ")
+	OBJ="$OUT_DIR/$(basename "${SRC%.*}").o"
+	riscv-none-elf-gcc -c $GCC_FLAGS "$SRC" -o "$OBJ"
+	OBJS+=("$OBJ")
 done
 
 # --- Link --------------------------------------------------------------------
 
 echo "Linking ELF..."
 riscv-none-elf-gcc \
-    "${OBJS[@]}" \
-    $GCC_FLAGS \
-    -Wl,-Map="$OUT_DIR/$MAP" \
-    -o "$OUT_DIR/$ELF"
+	"${OBJS[@]}" \
+	$GCC_FLAGS \
+	-Wl,-Map="$OUT_DIR/$MAP" \
+	-o "$OUT_DIR/$ELF"
 
 # --- Assembly listing --------------------------------------------------------
 
@@ -116,9 +116,9 @@ riscv-none-elf-nm -n "$OUT_DIR/$ELF" > "$OUT_DIR/$SYM"
 
 echo "Running hex conversion..."
 if [ -n "$OUTPUT_FILE" ]; then
-    python3 $FW_ROOT/tools/bin_to_hex_v2.py "$OUT_DIR/$BIN" -o "$OUTPUT_FILE" -l2_64bit "$(( ! FLAT_MEMORY_MODE ))" -byte "$BYTE_MODE"
+	python3 $FW_ROOT/tools/bin_to_hex_v2.py "$OUT_DIR/$BIN" -o "$OUTPUT_FILE" -l2_64bit "$(( ! FLAT_MEMORY_MODE ))" -byte "$BYTE_MODE"
 else
-    python3 $FW_ROOT/tools/bin_to_hex_v2.py "$OUT_DIR/$BIN" -l2_64bit "$(( ! FLAT_MEMORY_MODE ))" -byte "$BYTE_MODE"
+	python3 $FW_ROOT/tools/bin_to_hex_v2.py "$OUT_DIR/$BIN" -l2_64bit "$(( ! FLAT_MEMORY_MODE ))" -byte "$BYTE_MODE"
 fi
 
 # mv "$PROJ_ROOT"/l2_*.hex $OUT_DIR/

@@ -106,7 +106,7 @@ RUN mkdir -p /in /out /tools /repo
 # COPY build_v2.sh /tools/build_v2.sh
 # COPY bin_to_hex_v2.py /tools/bin_to_hex_v2.py
 
-RUN chmod +x /repo/RISC-V-Core/IVM_SoC/Firmware/tools/*
+# RUN chmod +x /repo/RISC-V-Core/IVM_SoC/Firmware/tools/*
 
 WORKDIR /tools
 

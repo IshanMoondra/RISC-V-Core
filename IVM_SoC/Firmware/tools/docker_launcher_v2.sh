@@ -3,8 +3,8 @@ set -e
 
 # Require environment
 if [ -z "$SOC_HOME" ] || [ -z "$FW_ROOT" ]; then
-    echo "[ERROR] Environment not loaded. Run boot_env.sh please. "
-    exit 1
+	echo "[ERROR] Environment not loaded. Run boot_env.sh please. "
+	exit 1
 fi
 
 # ---------------------------------------------------------------------------
@@ -43,8 +43,8 @@ LINKER="-T/in/linker/linker_soc_v2.ld"
 # ---------------------------------------------------------------------------
 
 if [ $# -lt 1 ]; then
-    echo "Usage: $0 <source_file> [extra gcc flags]"
-    exit 1
+	echo "Usage: $0 <source_file> [extra gcc flags]"
+	exit 1
 fi
 
 SOURCE_FILE=$1
@@ -58,19 +58,19 @@ EXTRA_FLAGS="$@"
 # ---------------------------------------------------------------------------
 
 docker run --rm \
-    -v "$PROJECT_ROOT":/repo \
-		-v "$IN_DIR":/in \
-    -v "$OUT_DIR":/out \
-    "$IMAGE" \
-    /tools/build_v2.sh \
-        /in/programs/"$BASENAME" \
-        -o /out/"${BASENAME%.*}.hex" \
-        $ISA \
-        $OPT \
-        $INCLUDES \
-        $LINKER \
-        $EXTRA_FLAGS \
-        '/in/src/*.c' \        
+	-v "$PROJECT_ROOT":/repo \
+	-v "$IN_DIR":/in \
+	-v "$OUT_DIR":/out \
+	"$IMAGE" \
+	/tools/build_v2.sh \
+		/in/programs/"$BASENAME" \
+		-o /out/"${BASENAME%.*}.hex" \
+		$ISA \
+		$OPT \
+		$INCLUDES \
+		$LINKER \
+		$EXTRA_FLAGS \
+		'/in/src/*.c' \        
 
 # ---------------------------------------------------------------------------
 # Organize output artifacts

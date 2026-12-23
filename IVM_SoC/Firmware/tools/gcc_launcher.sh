@@ -67,7 +67,7 @@ done
 
 BUILD_FLAGS=()
 
-if [[ $FLAT_MEMORY -eq 1 ]]; then
+if [[ $FLAT_MEMORY_MODE -eq 1 ]]; then
 	BUILD_FLAGS+=(--flat-memory)
 fi
 

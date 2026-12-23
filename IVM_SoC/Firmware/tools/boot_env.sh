@@ -10,6 +10,10 @@ if [[ "$HOSTNAME" == "ogras-elab-zeus-ak-3539aeh" ]]; then
 		export MSYS_NO_PATHCONV=1
 		export PROJ_ROOT="/e/GitHub"
 		export VERDI_HOME="/e/GitHub"
+	elif [[ "$HOSTNAME" == "DESKTOP-REN55M7" ]]; then
+		export MSYS_NO_PATHCONV=1
+		export PROJ_ROOT="$HOME/Desktop/GitHub/SOC_Stuff"
+		export VERDI_HOME="$HOME/Desktop/GitHub/SOC_Stuff"
 	elif [[ "$HOSTNAME" == "ishan-moondra-HP-EliteDesk-805-G6-SFF-PC" ]]; then
 		export PROJ_ROOT="/home/ishan-moondra/Desktop/GitHub/SOC_Stuff"
 		export VERDI_HOME="/home/ishan-moondra/Desktop/GitHub/SOC_Stuff"
