@@ -26,6 +26,7 @@ lint_off -rule UNDRIVEN
 
 // Coding style
 lint_off -rule BLKSEQ
+lint_off -rule SIMILARNAME
 lint_off -rule DECLFILENAME
 
 // Width warnings

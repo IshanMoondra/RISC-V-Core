@@ -32,8 +32,14 @@ def convert_bin_to_hex(input_file, output_file=None, byte_mode=False, l2_64bit=F
 		# Optional L2 64-bit packed output
 		# -----------------------------------------
 		if l2_64bit:
+			# base = os.path.splitext(os.path.basename(input_file))[0]
+			# l2_filename = f"l2_{base}.hex"
+
 			base = os.path.splitext(os.path.basename(input_file))[0]
-			l2_filename = f"l2_{base}.hex"
+
+			# Save L2 file in the same directory as the main output file
+			output_dir = os.path.dirname(os.path.abspath(output_file)) if output_file else os.getcwd()
+			l2_filename = os.path.join(output_dir, f"l2_{base}.hex")
 
 			# Convert to 32-bit words
 			words32 = [data[i:i+4] for i in range(0, len(data), 4)]

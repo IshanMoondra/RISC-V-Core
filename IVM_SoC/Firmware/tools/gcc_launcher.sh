@@ -3,8 +3,8 @@ set -e
 
 # Require environment
 if [ -z "$SOC_HOME" ] || [ -z "$FW_ROOT" ]; then
-    echo "[ERROR] Environment not loaded. Run boot_env.sh please. "
-    exit 1
+  echo "[ERROR] Environment not loaded. Run boot_env.sh please. "
+  exit 1
 fi
 
 # ---------------------------------------------------------------------------
@@ -31,18 +31,18 @@ OPT="-O0"
 # OPT="-O3"
 
 # Include paths (relative to project root)
-INCLUDES="-I/$IN_DIR/include -I/$IN_DIR/src -isystem/$IN_DIR/include -isystem/$IN_DIR/src"
+INCLUDES="-I$IN_DIR/include -I$IN_DIR/src -isystem$IN_DIR/include -isystem$IN_DIR/src"
 
 # # Linker script
-LINKER="-T/$IN_DIR/linker/linker_soc_v2.ld"
+LINKER="-T$IN_DIR/linker/linker_soc_v2.ld"
 
 # ---------------------------------------------------------------------------
 # Argument parsing
 # ---------------------------------------------------------------------------
 
 if [ $# -lt 1 ]; then
-    echo "Usage: $0 <source_file> [extra gcc flags]"
-    exit 1
+  echo "Usage: $0 <source_file> [extra gcc flags]"
+  exit 1
 fi
 
 SOURCE_FILE=$1
@@ -99,7 +99,11 @@ mv "$OUT_DIR"/*.dump  "$OUT_DIR"/dump/
 mv "$OUT_DIR"/*.sym   "$OUT_DIR"/sym/ 
 mv "$OUT_DIR"/*.o   	"$OUT_DIR"/object/ 
 
-mv "$OUT_DIR"/hex/"${BASENAME%.*}".hex   "$OUT_DIR"/hex/l2_firmware.hex
+if [[ $FLAT_MEMORY_MODE -eq 1 ]]; then
+	cp "$OUT_DIR"/hex/"${BASENAME%.*}".hex    "$OUT_DIR"/hex/l2_firmware.hex
+else
+  cp "$OUT_DIR"/hex/l2_"${BASENAME%.*}".hex "$OUT_DIR"/hex/l2_firmware.hex  
+fi
 
 echo "Build complete. Artifacts stored in:"
 echo "  $OUT_DIR/elf"
@@ -110,6 +114,5 @@ echo "  $OUT_DIR/asm"
 echo "  $OUT_DIR/dump"
 echo "  $OUT_DIR/sym"
 
-mv "$PROJ_ROOT"/l2_*.hex ""$OUT_DIR"/hex/l2_firmware.hex"
 echo "New L2 Firmware generated at:"
 echo ""$OUT_DIR"/hex/l2_firmware.hex"

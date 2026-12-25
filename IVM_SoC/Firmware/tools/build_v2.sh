@@ -121,6 +121,4 @@ else
 	python3 $FW_ROOT/tools/bin_to_hex_v2.py "$OUT_DIR/$BIN" -l2_64bit "$(( ! FLAT_MEMORY_MODE ))" -byte "$BYTE_MODE"
 fi
 
-# mv "$PROJ_ROOT"/l2_*.hex $OUT_DIR/
-
 echo "Build complete."
